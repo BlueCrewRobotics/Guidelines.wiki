@@ -1,0 +1,5 @@
+# Peer Reviews 
+Peer reviews are an imperative part of the Blue Crews workflow. Every commit will be scrutinized by at least one other programmer, You do not have to implement was is being said in the comments but you must at least take them into consideration. When you make a commit, your code is open to public discussion, this means you must be respectful because the rest of the team is able to see it (so be respectful).
+
+# Working on someone else's code
+When going through repositories to find some code to re-use you might find a few files you want to use you might find that there are parts what are just poorly written, or it might almost fit your needs but might need some tweaking; absolutely feel free to make changes. If you are rewriting bad code You just need to make a fork on a new branch and then when you get a to a point where you feel its ready to be merged, make a pull request and your modifications will be reviewed by the initial author of the code (unless of course they are no longer on the team) and the lead developer. 

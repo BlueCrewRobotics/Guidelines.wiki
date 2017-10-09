@@ -5,6 +5,6 @@ At the Blue Crew Robotics we care about writing good consistent code. This wiki 
 - [Peer Reviews](https://github.com/BlueCrewRobotics/Guidelines/wiki/Peer-Reviews)
 - [Writing Documentation](https://github.com/BlueCrewRobotics/Guidelines/wiki/Writing-Documentation)
 - [Commenting](https://github.com/BlueCrewRobotics/Guidelines/wiki/Commenting)
-- Variable Naming 
-- Function Naming 
+- Variables 
+- Functions
 - Class Naming

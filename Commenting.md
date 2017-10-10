@@ -11,7 +11,7 @@ write a comment.
     /*************************************
          a function for string splicing
     *************************************/
-I shouldn't have to say why this is wrong but I will;This is bad because 
+I shouldn't have to say why this is wrong but I will; This is bad because 
 it takes up space and distracts other programmers.Not to mention that it 
 is a waste of time for you. It is much better to do this:
 
@@ -33,3 +33,7 @@ obvious in your declaration what the variable is used for, so why put the
 comment in? We will go more in depth of how to name variables and functions 
 in each of there sections. 
 
+#### Being appropriate and using proper english
+
+- It is imperative to use proper english when writing your comments so that there is no confusion in what you are trying to say. 
+- It is also important to use clean language because our code is public, and can be viewed by anyone and it is terrible for our teams image. 

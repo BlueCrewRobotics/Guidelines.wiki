@@ -2,25 +2,29 @@
 
 We have simple rules to naming variables. 
 
-Never use single letter names (And then comment its purpose)
+- Never use single letter names (And then comment its purpose)
 
-	int x = 10; //Diameter of circle
+	  int x = 10; //Diameter of circle
 
-when it is easier for everyone for to just 
-do something like:
+  when it is easier for everyone for to just 
+  do something like:
 
-	int diameter = 10;
+	  int diameter = 10;
 
-If you must use a complex name for your variable you must use 
-camel case with the first letter being lowercase.
+
+
+- If you must use a complex name for your variable you must use 
+  camel case with the first letter being lowercase.
 	
-	string messageInput;
+	  string messageInput;
 
-Do not over-verbosely name your variables:
 
-	int widthOfCircle;
 
-this is so much extra for everybody involved when you could have 
-just said:
+- Do not over-verbosely name your variables:
 
-	int diameter;
+	  int widthOfCircle;
+
+  this is so much extra for everybody involved when you could have 
+  just said:
+
+	  int diameter;

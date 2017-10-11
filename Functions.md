@@ -11,7 +11,7 @@
 
        public void create_table_print_size();
 
- - Take a look at the example above, what if it had just been:
+   Take a look at the example above, what if it had just been:
 
        velocity();
 

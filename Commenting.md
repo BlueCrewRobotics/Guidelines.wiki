@@ -1,5 +1,3 @@
-# Commenting
-
 Commenting code is important, but you shouldn't bloat the source file with comments. 
 Comments should be tasteful. These are some simple things to keep in mind when you go 
 write a comment.

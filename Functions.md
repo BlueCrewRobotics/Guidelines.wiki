@@ -1,21 +1,20 @@
 # Functions 
 
-### Naming a function
+### Naming a Function
 - A function must have each word separated by an underscore (this is known as snake case) 
  we do this so we can easily discern between variables and functions.
  
       public bool is_velocity_positive();
 
--  Functions (like variables) must have accurate naming (never something like foo()) and 
- if you're function does more then one thing (which they shouldn't) then you must include it in the name:
+-  Functions (like variables) must have accurate naming (never something like 'foo()'). If you're function does more then one thing (which they shouldn't), then you must include it in the name:
 
        public void create_table_print_size();
 
-   Take a look at the example above, what if it had just been:
+   Take a look at the example above; what if it had just been:
 
        velocity();
 
-   You see, this is very confusing because it could be a way to set the velocity, or a way to print what the veo
+   You see, this is very confusing because it could be a way to set the velocity, or a way to print what the velocity is.
 
-### Function layout 
-Earlier it was mentioned that you shouldn't have more then one functionality in a function, because then its not _a_ function! it has two purposes. So, if you are looking at a function and seeing that it has two purposes then break it into two functions. 
+### Function Layout 
+Earlier it was mentioned that you shouldn't have more than one main operation in a function, because then it is not a function! It has more than one purpose. So, if you are looking at a function and seeing that it has more than one purpose, then you should break it into each respective function. 

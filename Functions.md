@@ -1,5 +1,3 @@
-# Functions 
-
 ### Naming a Function
 - A function must have each word separated by an underscore (this is known as snake case) 
  we do this so we can easily discern between variables and functions.

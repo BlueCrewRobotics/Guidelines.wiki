@@ -2,15 +2,15 @@
 - A function must have each word separated by an underscore (this is known as snake case) 
  we do this so we can easily discern between variables and functions.
  
-      public bool is_velocity_positive();
+      def is_velocity_positive()
 
 -  Functions (like variables) must have accurate naming (never something like 'foo()'). If you're function does more then one thing (which they shouldn't), then you must include it in the name:
 
-       public void create_table_print_size();
+       def create_table_print_size()
 
    Take a look at the example above; what if it had just been:
 
-       velocity();
+       def velocity()
 
    You see, this is very confusing because it could be a way to set the velocity, or a way to print what the velocity is.
 
